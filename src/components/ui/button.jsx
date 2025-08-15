@@ -1,0 +1,1 @@
+export function Button({children, variant, ...props}){return <button className={variant==='secondary'?'btn secondary':'btn'} {...props}>{children}</button>;}
